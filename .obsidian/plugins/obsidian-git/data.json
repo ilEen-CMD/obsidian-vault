@@ -1,0 +1,19 @@
+﻿{
+  "autoCommitMessage": "{{date}}",
+  "autoCommitInterval": 10,
+  "autoPushInterval": 30,
+  "autoPullInterval": 10,
+  "autoSyncInterval": 30,
+  "commitMessage": "vault sync: {{date}}",
+  "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
+  "autoSaveInterval": 5,
+  "autoPullOnBoot": true,
+  "disablePopups": false,
+  "disablePopupsForNoChanges": true,
+  "syncOnSave": true,
+  "syncMethod": "merge",
+  "syncAfterCommit": true,
+  "gitPath": "",
+  "showStatusBar": true,
+  "showProgressBar": true
+}

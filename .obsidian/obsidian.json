@@ -1,0 +1,10 @@
+﻿{
+  "showRibbon": true,
+  "showLineNumber": true,
+  "alwaysUpdateLinks": true,
+  "promptDelete": false,
+  "attachmentFolderPath": "./attachments",
+  "newFileLocation": "current",
+  "showUnsupportedFiles": false,
+  "communityPluginStartup": true
+}
